@@ -1,19 +1,19 @@
 * [[Home]]
-* [[Getting Started]]
+
+---
+* Main
+  * [[Getting Started]]
+  * [[Overview]]
+  * [[Core]]
+  * [[IViewX]]
+  * [[Application Design]]
+  * [[Examples]]
 
 ---
 
-* [[Overview]]
-* [[Core]]
-* [[IViewX]]
-* [[Application Design]]
-* [[Examples]]
-
----
-
-* [[Developer]]
-* [[Publishing a new Version]]
-* [[Generating API with JNAerator]]
+* Development
+  * [[Publishing a new Version]]
+  * [[Generating API with JNAerator]]
 
 ---
 
