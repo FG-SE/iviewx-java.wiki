@@ -15,6 +15,8 @@ for your data. If you want to implement your own chronologic data
 type, you have to implement the **[ChronologicComparable][1]**
 interface.
 
+### Example ###
+
 ```java
 public class MyData implements ChronologicComparable<MyData> {
     private int timestamp;
@@ -66,6 +68,8 @@ using the strategy pattern. The documentation for the
 [ETStabilizationStrategy][5] interface provides more information
 on how to create a custom stabilization strategy. If no stabilization
 strategy is supplied, no stabilization will be performed by default.
+
+### Example ###
 
 ```java
 public class MyDataReceiver extends ETReceiver<MyData> {
@@ -123,6 +127,8 @@ that acts as a bridge to the [RxJava][7] library.
 The **[ETRecorder][8]** class provides a easy way to asynchronously
 record data retrieved from a normal receiver.
 
+#### Example ####
+
 ```java
 ETRecorder<MyData> myRecorder = new ETRecorder<>(myDataReceiver);
 
@@ -149,6 +155,8 @@ Make sure you read up on backpressure and scheduling, as
 these are essential in realtime eyetracking applications.
 
 Please note that IView X Java provides a [RxJava 2.x][7] stream.
+
+#### Example ####
 
 ```java
 ETStreamService<MyData> myStreamService = new ETStreamService<>(myDataReceiver);
