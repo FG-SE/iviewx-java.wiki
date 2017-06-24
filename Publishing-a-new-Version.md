@@ -47,13 +47,13 @@ inside the `build.gradle` file:
 ```groovy
 version = '1.0.0'
 
-...
+//...
 
 IViewXJavaPublication(MavenPublication) {
     version: '1.0.0'
 }
 
-...
+//...
 
 version {
     name = '1.0.0'
