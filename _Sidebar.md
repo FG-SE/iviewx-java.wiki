@@ -9,8 +9,6 @@
   * [[Application Design]]
   * [[Examples]]
 
----
-
 * Development
   * [[Publishing a new Version]]
   * [[Generating API with JNAerator]]
