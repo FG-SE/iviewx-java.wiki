@@ -15,6 +15,10 @@ eyetracking data.
 
 We will look into these library parts in more depth in the next sections.
 
+---
+
+**Next:** [[Core]]
+
 [1]: https://github.com/FG-SE/iviewx-java/tree/master/src/main/java/de/unihannover/se/iviewxjava/core
 [2]: https://github.com/ReactiveX/RxJava
 [3]: https://github.com/FG-SE/iviewx-java/tree/master/src/main/java/de/unihannover/se/iviewxjava/iviewx

@@ -130,6 +130,10 @@ through very well, identify alternatives and workarounds and pay
 attention to non-functional requirements, such as performance
 requirements.
 
+---
+
+**Next:** [[Examples]]
+
 [1]: images/architecture.png
 [2]: https://github.com/ReactiveX/RxJava
 [3]: https://github.com/ReactiveX/RxJava/wiki

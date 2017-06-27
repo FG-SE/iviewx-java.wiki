@@ -1,5 +1,5 @@
-The core library provides all the classes and interfaces for working with
-chronologic data from various sources.
+The **core** library provides all the classes and interfaces for
+working with chronologic data from various sources.
 
 The building blocks of the core library are:
 
@@ -184,6 +184,10 @@ In the [Examples][11] folder in the IView X Java repository
 you can find small projects that show, how to create your own
 chronologic data types, how to create custom receivers, how
 to use the different receiver types and more.
+
+---
+
+**Next:** [[IViewX]]
 
 [1]: https://fg-se.github.io/iviewx-java/javadoc/de/unihannover/se/iviewxjava/core/chronologic/ChronologicComparable.html
 [2]: https://fg-se.github.io/iviewx-java/javadoc/de/unihannover/se/iviewxjava/core/chronologic/ETChronologicCollection.html
