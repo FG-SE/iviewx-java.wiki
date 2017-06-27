@@ -12,6 +12,7 @@ The building blocks of the iviewx library are:
 * [Data Types](#data-types)
 * [Receivers](#receivers)
 * [Serialization](#serialization)
+* [Exceptions](#exceptions)
 
 ## IViewX Services ##
 
@@ -121,6 +122,12 @@ support for the [ETSample][3] and [ETEvent][4] classes. You can find
 the serialization services and additional documentation on how to use
 them in the [serialization package][7].
 
+## Exceptions ##
+
+All parts of the iviewx library can throw runtime exceptions. The
+[documentation][8] lists the possible exceptions for every method.
+For an overview of all exceptions, see the [exception package][9].
+
 ---
 
 **Next:** [[Application Design]]
@@ -132,3 +139,5 @@ them in the [serialization package][7].
 [5]: https://fg-se.github.io/iviewx-java/javadoc/de/unihannover/se/iviewxjava/iviewx/data/ETEyeData.html
 [6]: https://fg-se.github.io/iviewx-java/javadoc/de/unihannover/se/iviewxjava/iviewx/data/ETEye.html
 [7]: https://fg-se.github.io/iviewx-java/javadoc/de/unihannover/se/iviewxjava/iviewx/serialization/json/package-summary.html
+[8]: https://fg-se.github.io/iviewx-java/javadoc/overview-summary.html
+[9]: https://fg-se.github.io/iviewx-java/javadoc/de/unihannover/se/iviewxjava/exception/package-summary.html
