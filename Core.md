@@ -101,7 +101,7 @@ public class MyDataReceiver extends ETReceiver<MyData> {
 
 Usually you will not have to implement a receiver
 on your own, as IView X Java provides you with the
-[Receivers](iviewx.md#receivers) used by the IView X SDK.
+[Receivers][11] used by the IView X SDK.
 But if you want to use your own data with the core library,
 you will have to provide a receiver that returns your
 chronologic data type.
@@ -111,7 +111,7 @@ data (for example in your tests, or for analyzing previously
 recorded data), IView X Java ships with a [ETPlaybackReceiver][6]
 that accepts a [ETChronologicCollection][2] and returns
 every element in chronologic order. This makes it easy to
-swap out a receiver for a real source, like an eyetracker,
+swap out real-source receivers, like an eyetracker,
 for a mocked implementation that simply *plays back* data.
 
 ## Advanced Receivers ##
@@ -119,7 +119,7 @@ for a mocked implementation that simply *plays back* data.
 The **Advanced Receivers** build on a normal receiver and
 extend its functionality. There are two advanced receivers
 that are included in IView X Java. A **[Recorder](#recorder)**
-for asynchronous data recording and a **[Reactive Stream](reactive-stream)**
+for asynchronous data recording and a **[Reactive Stream](#reactive-stream)**
 that acts as a bridge to the [RxJava][7] library.
 
 ### Recorder ###
@@ -152,9 +152,9 @@ There will be no detailed description on how to work with
 the reactive stream in this guide, as [RxJava][7] hosts
 a extensive [Wiki][10] that covers all you need to know.
 Make sure you read up on backpressure and scheduling, as
-these are essential in realtime eyetracking applications.
+these are essential in real-time eyetracking applications.
 
-Please note that IView X Java provides a [RxJava 2.x][7] stream.
+Please note that IView X Java provides a [RxJava 2.x][7] Flowable.
 
 #### Example ####
 
@@ -188,5 +188,5 @@ myStreamService.shutdown();
 [8]: https://fg-se.github.io/iviewx-java/javadoc/de/unihannover/se/iviewxjava/core/recorder/ETRecorder.html
 [9]: https://fg-se.github.io/iviewx-java/javadoc/de/unihannover/se/iviewxjava/core/reactive/ETStreamService.html
 [10]: https://github.com/ReactiveX/RxJava/wiki
-[11]: TODO
+[11]: https://github.com/FG-SE/iviewx-java/wiki/IViewX#receivers
 [12]: https://github.com/FG-SE/iviewx-java/wiki/IViewX#data-types

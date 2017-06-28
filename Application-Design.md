@@ -1,5 +1,5 @@
-When building a application with IView X Java, you have
-three different options of integrating eyetracking with
+When building an application with IView X Java, you have
+three different options of integrating eyetracking into
 your application.
 
 ![IView X Architecture][1]
@@ -15,7 +15,7 @@ This setup will mostly be found in video games, or interactive
 programs that run a similar main loop. You can get a new data
 sample every iteration of the loop, do time based operations
 (like looking at an object for more than one second), or control
-a object in the game world using the users gaze as an input.
+an object in the game world using the users gaze as an input.
 
 This approach is mostly unusable for normal GUI applications.
 All popular GUI frameworks run the application in a single
@@ -50,6 +50,8 @@ while(running) {
     calculateNewState();
     render();
 }
+
+IViewX.disconnect();
 ```
 
 ## Recorder ##
@@ -73,10 +75,10 @@ accurately post-process and analyze.
 ```java
 ETRecorder<ETEvent> recorder = new ETRecorder<>(IViewX.getEventReceiver());
 
-gui.showStimulus();
-
 startButton.onClick(e -> recorder.start());
 stopButton.onClick(e -> recorder.stop());
+
+gui.showStimulus();
 
 processButton.onClick(e -> {
     ETChronologicCollection<ETEvent> events = recorder.getRecordedData();
@@ -115,20 +117,19 @@ user interface that the user currently gazes at. While fetching this
 information is possible, using GUI framework features like
 `Platform.runLater()`, the frameworks are not giving you any guarantees
 on these operations. In the worst case, your application will flood the
-runLater-queue and your user interface will freeze.
+*runLater*-queue and your user interface will freeze.
 
 What programmers usually do instead, is play around that problem,
 by using a per-frame rendered user interface (as in the receiver example
-above), presenting a static stimulus (as in the recorder example above),
-reducing the frequency at which runLater-calls are invoked and making
-sure, that no 100% accurate data is expected, as instantanuous scheduling
-is usually not guaranteed.
+above), or presenting a static stimulus (as in the recorder example above),
+or reducing the frequency at which *runLater*-calls are invoked while making
+sure, that no completely accurate data is expected, as instantanuous
+scheduling is usually not guaranteed.
 
 How you approach your application design is very dependent on the
 kind of domain you are targeting. Make sure to think your design
 through very well, identify alternatives and workarounds and pay
-attention to non-functional requirements, such as performance
-requirements.
+attention to non-functional requirements, such as performance guarantees.
 
 ---
 

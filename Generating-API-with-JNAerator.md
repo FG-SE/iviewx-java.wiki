@@ -12,7 +12,7 @@ This creates a directory called `iviewxapi`, that
 contains all of the JNA bindings and no bundled
 library file. You will then have to copy the whole
 folder into the IView X Java project and make sure,
-that the `IViewXAPILibrary.java` file correctly
+that the `IViewXAPILibrary.java` binding correctly
 loads, if the `IViewXApi.dll` is in the users
 `PATH` environment variable.
 
@@ -23,6 +23,6 @@ guarantees for maintenance and updated documentation.
 If you only need to make small changes due to
 a new version of the IView X SDK, it might be
 easier to modify the existing JNA bindings than
-to completely regenerate everything.
+to regenerate everything.
 
 [1]: https://github.com/nativelibs4java/JNAerator

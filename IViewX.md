@@ -37,7 +37,7 @@ If you look through the documentation of the IViewX class, you will see,
 that all services are provided as static methods. We made this design
 decision to ensure, that only one connection at a time can be opened
 from a Java application. As you will see, this also decreases the amount
-of boilerplate-code needed for your eyetracking setup.
+of boilerplate code needed for your eyetracking setup.
 
 The next thing you want to do is calibrate your eyetracker for more
 accurate gaze to screen coordinate mapping:
@@ -64,7 +64,7 @@ and **[ETEvent][4]**.
 
 Samples contain eyetracking data, at a single point in time, for the
 left and right eye. The eyetracking data for a single eye is saved in
-a [ETEyeData][5] object.
+an [ETEyeData][5] object.
 
 This information contains:
 
@@ -120,7 +120,7 @@ sampleReceiver.setStabilizationStrategy(myStabilizationStrategy);
 IView X Java ships with JSON **serialization** and **deserialization**
 support for the [ETSample][3] and [ETEvent][4] classes. You can find
 the serialization services and additional documentation on how to use
-them in the [serialization package][7].
+them in the [json serialization package][7].
 
 ## Exceptions ##
 
