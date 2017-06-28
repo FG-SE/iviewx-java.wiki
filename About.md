@@ -1,12 +1,12 @@
-The project was developed at the
+IView X Java was developed at the
 *[Fachgebiet für Software Engineering][1]* at the
 *Leibniz University Hannover* as part of the
 eyetracking research conducted there.
 
 ## Authors ##
 
-* **Luca Fülbier** - *Developer* - ([GitHub][8])
-* **Oliver Karras** - *Project Supervisor* - ([FGSE Homepage][9])
+* **Luca Fülbier** - *Developer* - ([GitHub][2])
+* **Oliver Karras** - *Project Supervisor* - ([FGSE Homepage][3])
 
 ## Contact ##
 

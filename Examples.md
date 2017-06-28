@@ -20,7 +20,7 @@ of the library interconnect.
 * [Minimalistic example of reactive streams and RxJava][6]
 
 ## IViewX examples ##
-* [Working with the IViewX samoke receiver][7]
+* [Working with the IViewX sample receiver][7]
 * [Working with the IViewX event receiver][8]
 * [JSON serialization of IViewX data types][9]
 

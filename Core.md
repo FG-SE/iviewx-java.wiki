@@ -9,7 +9,7 @@ The building blocks of the core library are:
 
 ## Chronologic Data ##
 
-**Chronologic Data** is data that can be compared in terms of their
+**Chronologic Data** is data that can be compared in terms of its
 temporal acquisition. This is usually done by providing a timestamp
 for your data. If you want to implement your own chronologic data
 type, you have to implement the **[ChronologicComparable][1]**
@@ -38,7 +38,7 @@ public class MyData implements ChronologicComparable<MyData> {
 
 Usually you will not have to implement chronologic data types
 on your own, as IView X Java provides you with the
-[Data Types](#data-types) used by the IView X SDK. But if
+[Data Types][12] used by the IView X SDK. But if
 you want to use your own data with the core library, this
 will be your entry point.
 
@@ -174,17 +174,6 @@ doSomeOtherWork();
 myStreamService.shutdown();
 ```
 
-## Where to go next? ##
-
-Additional information on when to use the different receiver
-types can be found on the [Application Design][Application_Design.md]
-page.
-
-In the [Examples][11] folder in the IView X Java repository
-you can find small projects that show, how to create your own
-chronologic data types, how to create custom receivers, how
-to use the different receiver types and more.
-
 ---
 
 **Next:** [[IViewX]]
@@ -200,3 +189,4 @@ to use the different receiver types and more.
 [9]: https://fg-se.github.io/iviewx-java/javadoc/de/unihannover/se/iviewxjava/core/reactive/ETStreamService.html
 [10]: https://github.com/ReactiveX/RxJava/wiki
 [11]: TODO
+[12]: https://github.com/FG-SE/iviewx-java/wiki/IViewX#data-types
