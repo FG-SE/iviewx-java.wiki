@@ -3,7 +3,7 @@ The **iviewx-java** library is a Java adapter for the SMI IView X SDK.
 The library consists of two parts:
 
 The **[iviewx-java/core][1]** library contains classes and interfaces
-that allow fetching and stabilization of chronologically ordered data
+that allow the fetching and stabilization of chronologically ordered data
 from sources that provide a conforming receiver. The core library
 also offers services for asynchronous data recording and integration
 with **[RxJava][2]**.
