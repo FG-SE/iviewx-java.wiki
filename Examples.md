@@ -1,7 +1,10 @@
-In the IView X Java repository you can find a
-[folder] dedicated for small code examples,
-showing the different functionalities of the
-library.
+Besides the IView X Java repository, we set up
+a separate **[Examples Repository][10]**. This
+repository contains small code examples,
+showcasing how to write your own data types and
+receivers, working with the core library and
+setting up your eyetracking application using
+the iviewx library.
 
 We recommend studying the different examples,
 to get a feeling for how the different parts
@@ -30,3 +33,4 @@ of the library interconnect.
 [7]: https://github.com/FG-SE/iviewx-java-examples/blob/master/src/main/java/IViewXSampleApp.java
 [8]: https://github.com/FG-SE/iviewx-java-examples/blob/master/src/main/java/IViewXEventApp.java
 [9]: https://github.com/FG-SE/iviewx-java-examples/blob/master/src/main/java/Serialization.java
+[10]: https://github.com/FG-SE/iviewx-java-examples
